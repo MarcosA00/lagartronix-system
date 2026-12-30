@@ -3,4 +3,7 @@ node_modules
 .output
 .env
 dist
+.data/
+.local/
+.snapshots/
 especificacion.md

@@ -1,0 +1,75 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Control {
+  id        Int @id
+  version   Int @default(0)
+  published Int @default(-1)
+}
+
+model Event {
+  id         Int        @id @default(autoincrement())
+  name       String     @unique
+  arenas     Int
+  active     Boolean    @default(true)
+  categories Category[]
+}
+
+model Category {
+  id       Int      @id @default(autoincrement())
+  eventId  Int
+  event    Event    @relation(fields: [eventId], references: [id])
+  name     String
+  rules    Json
+  players  Player[]
+  games    Game[]
+  started  Boolean  @default(false)
+  advanced Boolean  @default(false)
+
+  @@unique([eventId, name])
+}
+
+model Player {
+  id         Int      @id @default(autoincrement())
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
+  seed       Int
+  name       String
+  school     String
+
+  @@unique([categoryId, seed])
+  @@unique([categoryId, name])
+}
+
+model Game {
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
+  number     Int
+  arena      Int
+  a          Int
+  b          Int
+  x          Int?
+  y          Int?
+
+  @@id([categoryId, number])
+}
+
+model Audit {
+  version   Int      @id
+  requestId String   @unique
+  operator  String   @default("superadmin")
+  action    String
+  payload   Json
+  createdAt DateTime @default(now())
+}
+
+model Session {
+  digest  String   @id
+  expires DateTime
+}
