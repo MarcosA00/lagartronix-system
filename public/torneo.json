@@ -1,0 +1,304 @@
+[
+  {
+    "name": "Minisumo Autónomo",
+    "teams": [
+      [
+        "Volt-X",
+        "TecNM Tlalnepantla"
+      ],
+      [
+        "Oni",
+        "IPN · UPIITA"
+      ],
+      [
+        "Titan",
+        "UNAM"
+      ],
+      [
+        "Fénix",
+        "TecNM Toluca"
+      ],
+      [
+        "Phantom",
+        "TecNM Tlalnepantla"
+      ],
+      [
+        "Nexus",
+        "IPN · UPIITA"
+      ],
+      [
+        "Hexa",
+        "UNAM"
+      ],
+      [
+        "Raptor",
+        "TecNM Toluca"
+      ]
+    ],
+    "matches": [
+      {
+        "a": 0,
+        "b": 4,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 0,
+        "b": 6,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 5,
+        "b": 3,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "x": 0,
+        "y": 1,
+        "arena": 1,
+        "state": "En vivo"
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "x": 1,
+        "y": 1,
+        "arena": 2,
+        "state": "En vivo"
+      }
+    ]
+  },
+  {
+    "name": "Minisumo RC",
+    "teams": [
+      [
+        "Rayo",
+        "TecNM Tlalnepantla"
+      ],
+      [
+        "Kraken",
+        "IPN · UPIITA"
+      ],
+      [
+        "Nitro",
+        "UNAM"
+      ],
+      [
+        "Atom",
+        "TecNM Toluca"
+      ],
+      [
+        "Cobra",
+        "TecNM Tlalnepantla"
+      ],
+      [
+        "Byte",
+        "IPN · UPIITA"
+      ],
+      [
+        "Echo",
+        "UNAM"
+      ],
+      [
+        "Blade",
+        "TecNM Toluca"
+      ]
+    ],
+    "matches": [
+      {
+        "a": 0,
+        "b": 4,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 0,
+        "b": 6,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "x": 2,
+        "y": 0,
+        "arena": 1,
+        "state": "Finalizado"
+      },
+      {
+        "a": 5,
+        "b": 3,
+        "x": 2,
+        "y": 1,
+        "arena": 2,
+        "state": "Finalizado"
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "x": 0,
+        "y": 1,
+        "arena": 1,
+        "state": "En vivo"
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "x": 1,
+        "y": 1,
+        "arena": 2,
+        "state": "En vivo"
+      }
+    ]
+  }
+]
